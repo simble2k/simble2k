@@ -51,5 +51,5 @@ I build performance-conscious software across **C++17**, **Python**, and **Kotli
 ## Contact
 
 - **Email:** [bao24032007@gmail.com](mailto:bao24032007@gmail.com)
-- **LinkedIn:** [Add your LinkedIn profile](https://linkedin.com/in/YOUR-HANDLE)
+- **LinkedIn:** [Bảo Phạm Quốc](www.linkedin.com/in/bảo-phạm-quốc-397a17375)
 - **GitHub:** [github.com/simble2k](https://github.com/simble2k)
