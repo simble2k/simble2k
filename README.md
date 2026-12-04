@@ -1,55 +1,65 @@
-# Phạm Quốc Bảo (`@simble2k`)
+<div align="center">
 
-Computer Science undergraduate at **HCMUS** (Ho Chi Minh City, Vietnam), focused on **Backend, Systems, and Full-Stack Engineering**.
+# Phạm Quốc Bảo
 
-I build performance-conscious software across **C++17**, **Python**, and **Kotlin**—from serverless web backends and desktop GUI tools to native Android apps.
+**CS @ HCMUS · Backend, Systems & Full-Stack Engineering**
 
----
+Ho Chi Minh City, Vietnam · Building performance-conscious software across C++, Python, and Kotlin.
 
-## Featured Projects
+<p>
+  <a href="mailto:bao24032007@gmail.com">
+    <img src="https://img.shields.io/badge/Email-bao24032007%40gmail.com-0D1117?style=flat-square&logo=gmail&logoColor=EA4335" alt="Email" />
+  </a>
+  <a href="https://www.linkedin.com/in/b%E1%BA%A3o-ph%E1%BA%A1m-qu%E1%BB%91c-397a17375">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0D1117?style=flat-square&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" />
+  </a>
+</p>
 
-### [THPT2026_ranking](https://github.com/simble2k/THPT2026_ranking) · [Live Demo](https://thpt-2026-ranking.vercel.app)
-`Python` `FastAPI` `Upstash Redis` `Supabase` `PostgreSQL` `Cloudflare Pages` `Vercel`
-- Serverless Vietnamese National High School Exam score lookup and ranking platform built to handle burst traffic.
-- Precomputes exact rank and percentile distributions via an async `aiohttp` + `SQLAlchemy` scraper into Redis `HashSets` for `O(1)` lookups without expensive database `RANK()` queries.
-
-### [PersonalFinanceManager](https://github.com/simble2k/PersonalFinanceManager) · [Video Demo](https://www.youtube.com/watch?v=onqQoX757z0)
-`C++17` `Raylib v5.5` `CMake`
-- Cross-platform desktop application for tracking income, expenses, multi-wallet balances, and recurring bills.
-- **My role:** Designed and implemented the backend transaction and recurring-payment engine, custom hash table (`NameTable`), binary `.dat` persistence, CLI, and validation logic.
-
-### [assistant-team03](https://github.com/baoduong2342007/assistant-team03)
-`Kotlin` `Jetpack Compose` `Firebase AI` `Python`
-- Multi-modal smart kitchen and study assistant (*CSC10014*).
-- **My role:** Built native Android Jetpack Compose screens, integrated Gemini Live voice interaction (*Nấu cùng tôi*), hardened microphone/navigation state and raw-JSON guardrails, and implemented the automated live AI evaluation suite.
-
-### [Data-Structure-Visualization](https://github.com/TranPhucKhanhh/Data-Structure-Visualization)
-`C++17` `SFML 3` `Dear ImGui` `CMake`
-- Interactive desktop algorithm and data-structure visualizer (*CS163 @ HCMUS*).
-- **My role:** Implemented the Shortest Path visualizer, Trie and Heap UI/animations, playback bar synchronization, and native fullscreen/graphics settings.
-
-### [CS202_Mario](https://github.com/pi-dieu-sam/CS202_Mario) · [Video Demo](https://youtu.be/3hM-mTqIGVo)
-`C++17` `SFML 2.6` `CMake`
-- 2D Super Mario platformer built with OOP and 6 design patterns (Singleton, Factory, Observer, Command, State, Strategy).
-- **My role:** Built the animated menu and attract loop, level selection previews, multiplayer HUD, save-slot/pause/game-over state UI, and navigation tests.
-
-### [Chess](https://github.com/simble2k/Chess)
-`HTML5` `CSS3` `Vanilla JavaScript`
-- Single-page PvP and PvAI chess web app featuring Easy/Medium/Hard AI, optional game timers, move history, and full chess rules (castling, en passant, pawn promotion).
+</div>
 
 ---
 
 ## Tech Stack
 
-- **Languages:** C++17, Python, Kotlin, SQL, JavaScript / HTML / CSS
-- **Backend & Data:** FastAPI, SQLAlchemy, PostgreSQL (Supabase), Redis (Upstash), Docker
-- **Mobile & Desktop UI:** Jetpack Compose, Raylib, SFML, Dear ImGui
-- **Tooling:** CMake, Git, GitHub Actions, Vercel, Cloudflare Pages
+<div align="center">
+
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B17-0D1117?style=flat-square&logo=cplusplus&logoColor=00599C" alt="C++17" />
+  <img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/Kotlin-0D1117?style=flat-square&logo=kotlin&logoColor=7F52FF" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/TypeScript-0D1117?style=flat-square&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/FastAPI-0D1117?style=flat-square&logo=fastapi&logoColor=009688" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-0D1117?style=flat-square&logo=jetpackcompose&logoColor=4285F4" alt="Jetpack Compose" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-0D1117?style=flat-square&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Redis-0D1117?style=flat-square&logo=redis&logoColor=FF4438" alt="Redis" />
+  <img src="https://img.shields.io/badge/Docker-0D1117?style=flat-square&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/CMake-0D1117?style=flat-square&logo=cmake&logoColor=064F8C" alt="CMake" />
+  <img src="https://img.shields.io/badge/SFML-0D1117?style=flat-square&logo=sfml&logoColor=8CC445" alt="SFML" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-0D1117?style=flat-square&logo=githubactions&logoColor=2088FF" alt="GitHub Actions" />
+</p>
+
+</div>
 
 ---
 
-## Contact
+## Featured Projects
 
-- **Email:** [bao24032007@gmail.com](mailto:bao24032007@gmail.com)
-- **LinkedIn:** [Add your LinkedIn profile](https://linkedin.com/in/YOUR-HANDLE)
-- **GitHub:** [github.com/simble2k](https://github.com/simble2k)
+| Project | Stack | Highlights & My Role | Links |
+| :--- | :--- | :--- | :--- |
+| **[THPT2026_ranking](https://github.com/simble2k/THPT2026_ranking)** | `Python` `FastAPI` `Redis` `Supabase` | Serverless national exam score lookup platform. Built async `aiohttp` + `SQLAlchemy` ingestion and precomputed Redis `HashSets` for `O(1)` rank/percentile queries. | [Live](https://thpt-2026-ranking.vercel.app) · [Repo](https://github.com/simble2k/THPT2026_ranking) |
+| **[PersonalFinanceManager](https://github.com/simble2k/PersonalFinanceManager)** | `C++17` `Raylib` `CMake` | Cross-platform desktop finance tracker. Designed backend transaction & recurring-payment engine, custom hash table (`NameTable`), binary `.dat` persistence, and CLI. | [Demo](https://www.youtube.com/watch?v=onqQoX757z0) · [Repo](https://github.com/simble2k/PersonalFinanceManager) |
+| **[assistant-team03](https://github.com/baoduong2342007/assistant-team03)** | `Kotlin` `Compose` `Firebase AI` | Multi-modal smart kitchen & study assistant (*CSC10014*). Built native Android UI, Gemini Live voice mode, navigation/JSON guardrails, and live AI eval suite. | [Repo](https://github.com/baoduong2342007/assistant-team03) |
+| **[Data-Structure-Visualization](https://github.com/TranPhucKhanhh/Data-Structure-Visualization)** | `C++17` `SFML 3` `ImGui` | Interactive algorithm visualizer (*CS163 @ HCMUS*). Built Shortest Path visualizer, Trie/Heap UI & animations, playback sync, and fullscreen/graphics settings. | [Repo](https://github.com/TranPhucKhanhh/Data-Structure-Visualization) |
+| **[CS202_Mario](https://github.com/pi-dieu-sam/CS202_Mario)** | `C++17` `SFML 2.6` `CMake` | 2D platformer built with OOP & 6 design patterns. Implemented animated menu & attract loop, level previews, multiplayer HUD, save/pause/game-over UI, and tests. | [Demo](https://youtu.be/3hM-mTqIGVo) · [Repo](https://github.com/pi-dieu-sam/CS202_Mario) |
+
+---
+
+## GitHub Stats
+
+<p align="center">
+  <img src="./assets/stats.svg" alt="GitHub Activity" width="49%" />
+  <img src="./assets/langs.svg" alt="Top Languages" width="49%" />
+</p>

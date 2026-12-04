@@ -1,0 +1,13 @@
+<svg width="440" height="178" viewBox="0 0 440 178" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GitHub Activity for simble2k">
+  <style>
+    .title { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #E6EDF3; }
+    .sub { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8B949E; }
+    .label { font: 500 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #C9D1D9; }
+    .value { font: 700 13px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #58A6FF; }
+  </style>
+  <rect x="0.5" y="0.5" width="439" height="177" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <text x="24" y="34" class="title">GitHub Activity</text>
+  <text x="416" y="34" text-anchor="end" class="sub">@simble2k</text>
+  <line x1="24" y1="45" x2="416" y2="45" stroke="#21262D"/>
+  <g transform="translate(24, 66)"><svg width="16" height="16" viewBox="0 0 24 24" y="-12"><path fill="#58A6FF" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1 5v5.2l3.6 2.1-.8 1.3L11.5 13V7H13Z"/></svg><text x="26" y="0" class="label">Contributions (12m)</text><text x="392" y="0" text-anchor="end" class="value">438</text></g><g transform="translate(24, 94)"><svg width="16" height="16" viewBox="0 0 24 24" y="-12"><path fill="#58A6FF" d="M6 3a3 3 0 1 0 1 5.83v6.34a3.001 3.001 0 1 0 2 0V8.83A3.001 3.001 0 0 0 6 3Zm12 10.17V9a4 4 0 0 0-4-4h-1.17l1.59-1.59L13 2l-4 4 4 4 1.41-1.41L12.83 7H14a2 2 0 0 1 2 2v4.17a3.001 3.001 0 1 0 2 0Z"/></svg><text x="26" y="0" class="label">Pull Requests</text><text x="392" y="0" text-anchor="end" class="value">32</text></g><g transform="translate(24, 122)"><svg width="16" height="16" viewBox="0 0 24 24" y="-12"><path fill="#58A6FF" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm0 18a8 8 0 1 1 0-16 8 8 0 0 1 0 16Zm-1-13h2v6h-2V7Zm0 8h2v2h-2v-2Z"/></svg><text x="26" y="0" class="label">Issues Opened</text><text x="392" y="0" text-anchor="end" class="value">19</text></g><g transform="translate(24, 150)"><svg width="16" height="16" viewBox="0 0 24 24" y="-12"><path fill="#58A6FF" d="M4 3h16a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1Zm1 2v14h14V5H5Zm2 3h10v2H7V8Zm0 4h7v2H7v-2Z"/></svg><text x="26" y="0" class="label">Active Repositories</text><text x="392" y="0" text-anchor="end" class="value">23</text></g>
+</svg>

@@ -1,0 +1,21 @@
+<svg width="440" height="178" viewBox="0 0 440 178" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top Languages for simble2k">
+  <style>
+    .title { font: 600 15px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #E6EDF3; }
+    .sub { font: 400 11px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8B949E; }
+    .label { font: 500 12.5px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #C9D1D9; }
+    .pct { font: 600 12px -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; fill: #8B949E; }
+  </style>
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="0" y="0" width="392" height="10" rx="5"/>
+    </clipPath>
+  </defs>
+  <rect x="0.5" y="0.5" width="439" height="177" rx="10" fill="#0D1117" stroke="#30363D"/>
+  <text x="24" y="34" class="title">Top Languages</text>
+  <text x="416" y="34" text-anchor="end" class="sub">by codebase</text>
+  <line x1="24" y1="45" x2="416" y2="45" stroke="#21262D"/>
+  <g transform="translate(24, 62)" clip-path="url(#bar-clip)">
+    <rect x="0.00" y="0" width="227.29" height="10" fill="#3572A5"/><rect x="227.29" y="0" width="78.75" height="10" fill="#f34b7d"/><rect x="306.04" y="0" width="47.53" height="10" fill="#A97BFF"/><rect x="353.57" y="0" width="28.67" height="10" fill="#3178c6"/><rect x="382.24" y="0" width="6.03" height="10" fill="#555555"/><rect x="388.27" y="0" width="3.73" height="10" fill="#e34c26"/>
+  </g>
+  <g transform="translate(24, 98)"><circle cx="5" cy="-4" r="4.5" fill="#3572A5"/><text x="16" y="0" class="label">Python</text><text x="184" y="0" text-anchor="end" class="pct">58.0%</text></g><g transform="translate(226, 98)"><circle cx="5" cy="-4" r="4.5" fill="#f34b7d"/><text x="16" y="0" class="label">C++</text><text x="184" y="0" text-anchor="end" class="pct">20.1%</text></g><g transform="translate(24, 124)"><circle cx="5" cy="-4" r="4.5" fill="#A97BFF"/><text x="16" y="0" class="label">Kotlin</text><text x="184" y="0" text-anchor="end" class="pct">12.1%</text></g><g transform="translate(226, 124)"><circle cx="5" cy="-4" r="4.5" fill="#3178c6"/><text x="16" y="0" class="label">TypeScript</text><text x="184" y="0" text-anchor="end" class="pct">7.3%</text></g><g transform="translate(24, 150)"><circle cx="5" cy="-4" r="4.5" fill="#555555"/><text x="16" y="0" class="label">C</text><text x="184" y="0" text-anchor="end" class="pct">1.5%</text></g><g transform="translate(226, 150)"><circle cx="5" cy="-4" r="4.5" fill="#e34c26"/><text x="16" y="0" class="label">HTML</text><text x="184" y="0" text-anchor="end" class="pct">1.0%</text></g>
+</svg>
